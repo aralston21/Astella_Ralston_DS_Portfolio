@@ -12,25 +12,33 @@ Hello! My name is Astella, I am from Flagstaff, Arizona currently attending Brig
 
 ## Currently
 
-A Junior Year Student in Rexburg, Idaho at Brigham Young University - Idaho, studying Statistics with an emphasis in Actuarial Science and a minor in Data Science. 
+A Senior Year Student in Rexburg, Idaho at Brigham Young University - Idaho, studying Statistics with an emphasis in Actuarial Science and a minor in Data Science. 
 
-I am also actively studying to take the Financial Mathematics Actuarial Exam in June, working daily to reach 300 hours of overall study before taking to exam. 
+Passed both preliminary Actuarial Exams - Financial Mathematics in August and Probability in November. Candidate for Exam Statistical Risk Modeling in May. 
 
 ### Specialized in
 
 - Actuarial science
-- Data Science and Programming
+- Data Science
+- R Programming
+- Python Programming
+- Statistical Modeling
 
 ## Education
 
 Brigham Young University - Idaho | 2021 - 2027 
-Statistics - Actuarial Emphasis 
+Majoring in Statistics - Actuarial Emphasis, Minoring in Data Science
+3.971 GPA
 
 ## Work Experience
 
+Teaching Assistant | 2026 - Present
+- Support 30 - 40 students per course across beginning and advanced statistics, leading office hours to reinforce lecture material and improve comprehension of exam concepts
+- Grade assignments and exams, providing feedback that helped students identify and correct recurring errors
+
 College Mathematics Tutor and Lab Supervisor | 2024 - Present
-- Used teaching and problem solving skills to improve grades by 85%
-- Exercised leadership managing a team to assist 50-70 students at a given time
-- Assist students in achieving academic goals by increasing skill and understanding in mathematical concepts.
+- Tutor students one-on-one across calculus and statistics, reinforcing core quantitative concepts
+- Supervise and schedule a team of 5-6 peer tutors, coordinating coverage across the math lab's weekly hours
+- Train incoming tutors on lab procedures and teaching approaches, improving consistency of student support
 
 
